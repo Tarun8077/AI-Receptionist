@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+.next/
+out/
+
+# env — never commit secrets
+.env
+.env.*
+!.env.example
+
+# logs & misc
+*.log
+.DS_Store
+coverage/
+.vercel
+.turbo

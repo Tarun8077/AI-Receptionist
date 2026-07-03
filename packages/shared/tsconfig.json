@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    // This package is never compiled standalone — it's bundled by its
+    // consumers (Next/webpack for web, tsup/esbuild for api), so Bundler
+    // resolution with extensionless imports is the correct mode.
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "rootDir": "src",
+    "noEmit": true
+  },
+  "include": ["src"]
+}
